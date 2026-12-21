@@ -1,3 +1,5 @@
+[English](README.md) | **Español**
+
 # Proyectos móviles (Android)
 
 Proyectos académicos de desarrollo de aplicaciones móviles Android, escritos en **Kotlin** con **Jetpack Compose**, desarrollados durante la carrera de Ingeniería en Sistemas de Información en la Universidad Nacional de Costa Rica.
