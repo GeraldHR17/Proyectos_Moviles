@@ -24,6 +24,12 @@ Buscador de artículos de la Wikipedia en español.
 - Navegación con Navigation Compose y animación de bienvenida con **Lottie**.
 - Arquitectura **MVVM** (ViewModel, repositorio y estados de UI).
 
+**Demo**
+
+Búsqueda, detalle de artículo y favoritos.
+
+<video src="https://github.com/user-attachments/assets/596c3ca6-8562-4cd8-8018-6c27f5fc9e70" width="280" controls muted></video>
+
 ## Tecnologías
 
 | Área | Herramientas |
